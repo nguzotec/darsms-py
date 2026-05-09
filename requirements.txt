@@ -1,0 +1,14 @@
+# SMS Service Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependency for HTTP requests
+requests>=2.25.0
+
+# Optional: For development and testing
+# Uncomment to use in development
+# pytest>=6.0.0              # Testing framework
+# pytest-cov>=2.12.0         # Code coverage
+# flake8>=3.9.0              # Code style checker
+# pylint>=2.7.0              # Code analyzer
+# black>=21.0                # Code formatter
+# mypy>=0.910                # Type checker
