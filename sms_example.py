@@ -15,7 +15,7 @@ def main():
     # Example 1: Send SMS to multiple recipients
     print("Example 1: Sending SMS to multiple recipients")
     try:
-        recipients = ["255686090303", "255786550809"]
+        recipients = ["255786550809", "255786550809"]
         message = "Hello! This is a test message from our SMS service."
 
         response = sms_service.send_sms(
@@ -32,7 +32,7 @@ def main():
     # Example 2: Send SMS to a single recipient
     print("Example 2: Sending SMS to a single recipient")
     try:
-        phone_number = "255686090303"
+        phone_number = "255786550809"
         message = "Dear customer, your order has been confirmed. Thank you!"
 
         response = sms_service.send_single_sms(
@@ -66,7 +66,7 @@ def main():
     # Example 4: Custom sender ID
     print("Example 4: Using custom sender ID")
     try:
-        phone_number = "255686090303"
+        phone_number = "255786550809"
         message = "This message has a custom sender ID."
         custom_sender = "MZENGA SEC"
 
@@ -87,7 +87,7 @@ def main():
     try:
         # This will fail due to empty message
         response = sms_service.send_sms(
-            to=["255686090303"],
+            to=["255786550809"],
             message=""  # Empty message
         )
     except ValueError as e:

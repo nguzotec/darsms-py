@@ -10,8 +10,8 @@ logger = logging.getLogger(__name__)
 
 # Default settings (can be overridden in settings.py)
 DEFAULT_API_URL = 'https://dev.darsms.co.tz/api/v1/integrations/sms/send'
-DEFAULT_API_KEY = 'darsms_a50ce01beec2823746d25e15694076c4dc478ed8fa4019ce'
-DEFAULT_SENDER_ID = 'MZENGA SEC'
+DEFAULT_API_KEY = 'darsms_xxxxyyyzzz'  # Replace with your actual API keys
+DEFAULT_SENDER_ID = 'DARSMS'
 DEFAULT_TIMEOUT = 15
 
 class SMSService:
